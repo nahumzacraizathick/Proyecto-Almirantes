@@ -1,0 +1,56 @@
+# ================================================================================
+#  Inanna Sophia AI - requirements.txt (Optimizado para Prueba de Carga/Consola)
+# ================================================================================
+# Creador: Nahum Sanchez Arce
+#
+# INSTRUCCIONES DE INICIO RÁPIDO:
+# 1. Activa tu entorno virtual (venv).
+# 2. Instala la Fase 1: pip install -r requirements.txt
+# 3. Prueba tu main.py. Si todo arranca, procede a instalar los módulos de la Fase 2.
+# ================================================================================
+
+# --------------------------------------------------------------------------------
+# FASE 1: NÚCLEO BÁSICO Y ORQUESTADOR (Instalación rápida y segura)
+# --------------------------------------------------------------------------------
+requests>=2.31.0          # Peticiones HTTP
+schedule>=1.2.0           # Programación de tareas
+colorama>=0.4.6           # Formato y colores en consola (útil para logs)
+typing_extensions>=4.7.0  # Tipos avanzados
+packaging>=23.0           # Manejo de versiones interno
+
+# --- Voz Básica (Sin modelos pesados aún) ---
+SpeechRecognition>=3.10.1 # STT Base
+pyttsx3>=2.90             # TTS offline (Nota: En Linux/Termux requiere espeak: apt install espeak)
+
+# --- Matemáticas base (Para el NeuroModulador simulado) ---
+numpy>=1.24.0             # Operaciones numéricas core
+
+# --------------------------------------------------------------------------------
+# FASE 2: MOTORES DE IA Y BASES DE DATOS (Pesados - Descomentar según capacidad)
+# --------------------------------------------------------------------------------
+# ADVERTENCIA: Si usas Termux puro, scipy y torch pueden requerir compilación manual 
+# o un entorno proot (Ubuntu en Termux).
+
+# --- NLP y Embeddings ---
+# nltk>=3.8.0
+# torch                   # Instalar manualmente desde pytorch.org según tu hardware
+# transformers>=4.35.0
+# sentencepiece>=0.1.99
+# sentence-transformers>=2.2.2 
+
+# --- Base de Datos Vectorial (Personal Coach) ---
+# chromadb>=0.4.15        # Nota: Requiere SQLite > 3.35 en tu sistema.
+
+# --- NeuroModulador (Avanzado) ---
+# scipy>=1.11.0           # Requerido para procesamiento de señales y filtros EEG
+
+# --- STT Avanzado ---
+# openai-whisper>=20231117 # Requiere FFmpeg instalado en el sistema
+
+# --------------------------------------------------------------------------------
+# FASE 3: MÓDULOS DE ARCHIVOS Y MULTIMEDIA (Desactivados para prueba de consola)
+# --------------------------------------------------------------------------------
+# PyMuPDF>=1.23.0         # Lectura de PDFs
+# Pillow>=10.0.0          # Manipulación de imágenes
+# py7zr>=0.20.0           # Archivos comprimidos
+# sounddevice>=0.4.6      # Emisión de tonos binaurales reales (falla en algunos servidores sin audio)
